@@ -1,16 +1,16 @@
-Superstore Sales Analysis - SQL Project
+# Superstore Sales Analysis - SQL Project
 
 SQL analysis of Superstore sales data (2014-2017) using SQLite in DB Browser.
 
-Project Overview
+## Project Overview
 This project investigates overall business performance, profitability by category and sub-category, the impact of discounting, and profitability by region. Five questions were used to build the analysis step by step.
 
-Tools Used
+## Tools Used
 - SQL (SQLite)
 - DB Browser for SQLite
 - Microsoft Word / PDF for reporting
 
-Questions Answered
+## Questions Answered
 1. How big is the business, over what period, and is it profitable?
 2. How have sales and profit changed by year and category?
 3. Which sub-categories generate profit, and which lose money?
@@ -25,12 +25,12 @@ Key Findings
 - Central region has the highest average discount (24.04%) and lowest margin (7.92%)
 - West region has the lowest average discount (10.93%) and highest profit (108,418)
 
-Conclusion
+## Conclusion
 The business does not have a sales problem. It has a discounting problem. Limiting discounts to 20% and reviewing Tables and Bookcases pricing would significantly improve profitability.
 
-Files
+## Files
 - `superstore_analysis.sql` - All SQL queries used in this project
 - `SUPERSTORE_DATA_ANALYST_PROJECT_1.pdf` - Full project report with screenshots and insights
 
-Author
+## Author
 Lusindiso Prince Mabandla
